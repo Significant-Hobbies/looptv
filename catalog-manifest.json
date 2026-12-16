@@ -1,20 +1,20 @@
 {
   "$comment": "Catalog audit baselines. Auto-rebaselined by CI after each passing audit (validate-catalog-manifest.mjs --update). See docs/catalog-auditability.md for thresholds and overrides.",
-  "generatedAt": "2026-12-02T01:01:04.180Z",
+  "generatedAt": "2026-12-16T01:51:28.884Z",
   "thresholds": {
     "maxStationDropPct": 30,
     "minStationDropAbs": 5,
     "maxTotalDropPct": 20,
     "maxVideoChurnPct": 50
   },
-  "totalVideos": 9203,
+  "totalVideos": 9204,
   "stations": {
     "ai": 442,
     "comedy": 764,
     "design": 308,
     "explainers": 712,
     "film": 142,
-    "finance": 223,
+    "finance": 224,
     "fitness": 267,
     "hackertube": 295,
     "math": 348,
@@ -286,10 +286,6 @@
         "t": "Better Than DAIN? NEW BEST Tool for Boosting Video's FPS with AI [RIFE/Flowframes]",
         "d": 293
       },
-      "640KMYtxCeI": {
-        "t": "Building Multimodal AI Agents From Scratch — Apoorva Joshi, MongoDB",
-        "d": 2218
-      },
       "64Izfm24FKA": {
         "t": "OpenAssistant - ChatGPT's Open Alternative (We need your help!)",
         "d": 2148
@@ -350,6 +346,10 @@
         "t": "Remove This! ✂️ AI-Based Video Completion is Amazing!",
         "d": 393
       },
+      "87DwPZhcdTQ": {
+        "t": "Meet GPT-Live",
+        "d": 191
+      },
       "8hXsUNr3TXs": {
         "t": "DeepMind Takes A Step Towards General AI! 🤖",
         "d": 446
@@ -378,6 +378,10 @@
         "t": "Simulating A Virtual World…For A Thousand Years! 🤯",
         "d": 321
       },
+      "9cAkSBXcPUk": {
+        "t": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+        "d": 323
+      },
       "9dSkvxS2EB0": {
         "t": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces (Paper Explained)",
         "d": 2440
@@ -389,10 +393,6 @@
       "9fubhllmsBU": {
         "t": "Field Guide to Fable — Thariq Shihipar, Anthropic",
         "d": 1168
-      },
-      "9jgcT0Fqt7U": {
-        "t": "Builders Unscripted: Ep. 1 - Peter Steinberger, Creator of OpenClaw",
-        "d": 1888
       },
       "9xlSy9F5WtE": {
         "t": "New DeepMind AI Beats AlphaGo 100-0 | Two Minute Papers #201",
@@ -441,6 +441,10 @@
       "AnsXWH2_EBU": {
         "t": "How Anthropic Merges 30,000 Code Changes a Day - Manish Kapur, Sonar & Addy Osmani, Anthropic",
         "d": 1133
+      },
+      "AnUH-wLTizU": {
+        "t": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+        "d": 960
       },
       "aQctoORQwLE": {
         "t": "NVIDIA’s New AI: Video Game Graphics, Now 60x Smaller!",
@@ -493,6 +497,10 @@
       "bOC3DisEOfg": {
         "t": "Introducing GPT-6 Astra for developers",
         "d": 204
+      },
+      "BsfkD3cw1fU": {
+        "t": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+        "d": 470
       },
       "bU5gDVyu_28": {
         "t": "Does Code Quality Still Matter? It Depends on This — Max Kanat-Alexander, Capital One",
@@ -578,6 +586,10 @@
         "t": "Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare",
         "d": 1206
       },
+      "Cyt3LU8TyNc": {
+        "t": "\"Where is all the automation?\" — Diogo Almeida, TypeSafe AI",
+        "d": 1400
+      },
       "d5EltXhbcfA": {
         "t": "Building and evaluating AI Agents — Sayash Kapoor, AI Snake Oil",
         "d": 1200
@@ -614,6 +626,10 @@
         "t": "Introducing GPT-4o",
         "d": 1573
       },
+      "DqJv5m-Tr6s": {
+        "t": "Introducing GPT-6.3 Astra",
+        "d": 130
+      },
       "Dt0cA2phKfU": {
         "t": "Ubisoft’s New AI: Breathing Life Into Games!",
         "d": 358
@@ -641,10 +657,6 @@
       "EfXxOnSr52Y": {
         "t": "2 AIs Enhance Anime to 4K 240FPS, but is it good?",
         "d": 480
-      },
-      "eGpIXJ0C4ds": {
-        "t": "Anthropic Found Out Why AIs Go Insane",
-        "d": 572
       },
       "eHipy_j29Xw": {
         "t": "OpenAI Five",
@@ -706,10 +718,6 @@
         "t": "Can We Simulate Tearing Meat? 🥩",
         "d": 421
       },
-      "ffarLQDQmC4": {
-        "t": "NVIDIA’s AI Learned On 40,000,000,000 Materials!",
-        "d": 374
-      },
       "fFL7la73RO4": {
         "t": "New DeepSeek Research - The Future Is Here!",
         "d": 755
@@ -757,10 +765,6 @@
       "g_NgCLTibiM": {
         "t": "Make Your AI Agents Predictable With Graph Engineering - Zachary Blumenfeld, Neo4j",
         "d": 1236
-      },
-      "g_qxoznfa7E": {
-        "t": "Work with Apps—12 Days of OpenAI: Day 11",
-        "d": 1144
       },
       "g-N8lfceclI": {
         "t": "AI Converts Cartoon Characters To Real Life [Pixel2Style2Pixel]",
@@ -862,6 +866,10 @@
         "t": "NVIDIA's AI Creates Beautiful Images From Your Sketches! ✏️",
         "d": 250
       },
+      "HyOg_PdrvGg": {
+        "t": "Getting started with dots",
+        "d": 316
+      },
       "HyOW6fmkgrc": {
         "t": "Google’s Imagen AI: Outrageously Good! 🤖",
         "d": 452
@@ -953,14 +961,6 @@
       "jwSbzNHGflM": {
         "t": "Learning Dexterity",
         "d": 210
-      },
-      "kA-P9ood-cE": {
-        "t": "GPT 4.1 in the API",
-        "d": 1392
-      },
-      "KeepnvtICWo": {
-        "t": "NVIDIA's Magical AI Speaks Using Your Voice! 🙊",
-        "d": 337
       },
       "kie4wjB1MCw": {
         "t": "Virtual Characters Learn To Work Out…and Undergo Surgery 💪",
@@ -1234,6 +1234,10 @@
         "t": "Coding with GPT-5",
         "d": 428
       },
+      "PTuBIC_1tmc": {
+        "t": "Meet Skydive in ChatGPT",
+        "d": 140
+      },
       "PYZIOMvkUF8": {
         "t": "How Did Open Source Catch Up To OpenAI? [Mixtral-8x7B]",
         "d": 346
@@ -1318,6 +1322,10 @@
         "t": "DeepFake Detector AIs Are Good Too!",
         "d": 304
       },
+      "rQktQuQajV0": {
+        "t": "Claude’s New Discovery Is Not What You Think",
+        "d": 554
+      },
       "rR5_emVeyBk": {
         "t": "AI made this music video | What happens when OpenAI's CLIP meets BigGAN?",
         "d": 833
@@ -1374,6 +1382,10 @@
         "t": "This AI Learned Boxing…With Serious Knockout Power! 🥊",
         "d": 363
       },
+      "suIHOhNhgao": {
+        "t": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+        "d": 1394
+      },
       "SWGBN1KvG6c": {
         "t": "We Just Turned Down Millions of Dollars. Here Is Why.",
         "d": 633
@@ -1421,10 +1433,6 @@
       "TCH_1BHY58I": {
         "t": "Building makemore Part 2: MLP",
         "d": 4540
-      },
-      "tEzs3VHyBDM": {
-        "t": "Building OpenAI o1 (Extended Cut)",
-        "d": 1334
       },
       "tfb6aEUMC04": {
         "t": "OpenAI Five Beats World Champion DOTA2 Team 2-0! 🤖",
@@ -1638,10 +1646,6 @@
         "t": "Dendi vs. OpenAI at The International 2017",
         "d": 1498
       },
-      "WkBPX-oDMnA": {
-        "t": "Understanding is the new bottleneck — Geoffrey Litt, Notion",
-        "d": 1173
-      },
       "Wq45rvPGNHs": {
         "t": "Introducing ChatGPT Work, powered by Codex and GPT-5.6",
         "d": 2108
@@ -1705,10 +1709,6 @@
       "XwL_cRuXM2E": {
         "t": "All You Need To Know About Running LLMs Locally",
         "d": 629
-      },
-      "yCIYS9fx56U": {
-        "t": "Reinforcement Fine-Tuning—12 Days of OpenAI: Day 2",
-        "d": 1236
       },
       "YiFqcu9YA38": {
         "t": "Dashboards Are Dead — Sarah Simionescu, Composio",
@@ -2027,6 +2027,10 @@
       "2JYCSgCPVBQ": {
         "t": "Orgy Scheming - Sex House - Ep. 8",
         "d": 369
+      },
+      "2L2Ht_MaImw": {
+        "t": "Would you watch this?",
+        "d": 80
       },
       "2LaYILqP9KA": {
         "t": "Super human interview",
@@ -2972,10 +2976,6 @@
         "t": "How Captain America: Civil War Should Have Ended",
         "d": 393
       },
-      "fVpIVns9-2A": {
-        "t": "What did I just watch...",
-        "d": 47
-      },
       "fWiCZWmdCmU": {
         "t": "How Saw Should Have Ended",
         "d": 135
@@ -3503,10 +3503,6 @@
       "lraDNDuFNj8": {
         "t": "Naturally - Studio C",
         "d": 175
-      },
-      "LtvPbNf7dPM": {
-        "t": "Should Food Cost More?",
-        "d": 206
       },
       "Lv7TBuOPi2c": {
         "t": "If Being Annoying Was A Job",
@@ -4347,6 +4343,10 @@
       "UNsFdzRP-vM": {
         "t": "Fix The Baby",
         "d": 35
+      },
+      "uOIzzwTNluk": {
+        "t": "Finding Masculine Halloween Costumes For Your Effeminate Son",
+        "d": 48
       },
       "uqbv-yLLtBk": {
         "t": "How Are You Feeling - Studio C",
@@ -5234,6 +5234,10 @@
         "t": "Sketch like an Architect (Techniques + Tips from a Real Project)",
         "d": 489
       },
+      "EYXgfHNq6mo": {
+        "t": "How to Stand Out When Everyone Sells the Same Thing",
+        "d": 639
+      },
       "f2LKsNTloeY": {
         "t": "8 Habits of Successful Architects",
         "d": 576
@@ -5929,10 +5933,6 @@
       "VwgZtqTQzg8": {
         "t": "Usefulness, Utility, Usability:  3 Goals of UX Design (Jakob Nielsen)",
         "d": 132
-      },
-      "W3A33dmp17E": {
-        "t": "Atomic Design - How To Make Web and UI Design Easier",
-        "d": 604
       },
       "W9r5NbxxTW0": {
         "t": "3 Keys To Success—How To Run A Design Business  pt.1",
@@ -9764,6 +9764,10 @@
         "t": "Jane Street Internship 2025: Projects, Mentorship, and Learning",
         "d": 174
       },
+      "chNPXfvrxos": {
+        "t": "OpenAI's IPO Will Probably Never Happen",
+        "d": 942
+      },
       "CqApXh80HVo": {
         "t": "Canada's Condo Conundrum",
         "d": 1455
@@ -10036,6 +10040,10 @@
         "t": "Investment Analyst Reacts to Finance TikToks - Doomsday Doomscrolling",
         "d": 1389
       },
+      "N4WCPG5A7Ao": {
+        "t": "An Inside Look at Jane Street's Hong Kong Internship Program 2024",
+        "d": 149
+      },
       "nKHzfQd4lOo": {
         "t": "Investment Analyst Reacts to Finance TikToks - Holiday Special 2024",
         "d": 1246
@@ -10264,6 +10272,10 @@
         "t": "How A German Billionaire Lost EVERYTHING",
         "d": 528
       },
+      "vfDMkTBF83Q": {
+        "t": "The Rise And Fall of Volvo (And Polestar)",
+        "d": 1243
+      },
       "vgc9nGO8Bos": {
         "t": "The Daewoo Group - Korea's $50 Billion Fraud",
         "d": 1207
@@ -10275,10 +10287,6 @@
       "vJx95SUWsuM": {
         "t": "Zeekler.com: The Ponzi Scheme Larger than Madoff's",
         "d": 874
-      },
-      "VmE2qLJaNoo": {
-        "t": "MicroStrategy's \"Infinite Money Glitch\" Explained",
-        "d": 1116
       },
       "Vo5P9TCNqWY": {
         "t": "The Strangest Ponzi Scheme We've Ever Covered",
@@ -10392,10 +10400,6 @@
         "t": "The Crazy Tariff Announcement Crashing Markets",
         "d": 1055
       },
-      "zcrJlhk8mes": {
-        "t": "Carl Icahn's Hedge Fund Is Imploding",
-        "d": 706
-      },
       "zPLc3jjHbnU": {
         "t": "3Blue1Brown Talks Machine Learning with Jane Street",
         "d": 1659
@@ -10485,6 +10489,10 @@
       "1u30bEkE2dE": {
         "t": "15 Minute Relaxed Stretching Routine! (FOLLOW ALONG)",
         "d": 959
+      },
+      "2-3wv5kLNnw": {
+        "t": "The Complete Handstand Guide | From Absolute Beginner",
+        "d": 613
       },
       "21lYP86dHW4": {
         "t": "Top 3 Shoulder Exercises For 3D Delts",
@@ -11089,10 +11097,6 @@
       "pfPlp1Ql1Hs": {
         "t": "Full Body Flexibility Routine (FREE DOWNLOAD)",
         "d": 834
-      },
-      "PGcTxvw6-lo": {
-        "t": "BODYWEIGHT ROW TUTORIAL | Starting Calisthenics",
-        "d": 555
       },
       "pi0PQZFFo4A": {
         "t": "Science-Based Lifting Is Over (My Bad)",
@@ -13202,10 +13206,6 @@
         "t": "There is only One True Parabola",
         "d": 582
       },
-      "HPfAnX5blO0": {
-        "t": "Glitch Primes and Cyclops Numbers - Numberphile",
-        "d": 812
-      },
       "HrRMnzANHHs": {
         "t": "Calculating π by hand",
         "d": 1120
@@ -13526,6 +13526,10 @@
         "t": "The 10,000 Domino Computer",
         "d": 1347
       },
+      "OURyWqHb5M4": {
+        "t": "A Viewer Saved My Life - Numberphile",
+        "d": 550
+      },
       "OZzIvl1tbPo": {
         "t": "Superpermutations: the maths problem solved by 4chan",
         "d": 1231
@@ -13621,6 +13625,10 @@
       "rB83DpBJQsE": {
         "t": "Divergence and curl:  The language of Maxwell's equations, fluid flow, and more",
         "d": 942
+      },
+      "rbu7Zu5X1zI": {
+        "t": "How I animate 3Blue1Brown | A Manim demo with Ben Sparks",
+        "d": 3221
       },
       "RcVA8Nj6HEo": {
         "t": "What is PLUS times PLUS?",
@@ -14030,10 +14038,6 @@
         "t": "You Have No Idea What Gandalf Is",
         "d": 267
       },
-      "ZA4JkHKZM50": {
-        "t": "Why “probability of 0” does not mean “impossible” | Probabilities of probabilities, part 2",
-        "d": 601
-      },
       "zeJD6dqJ5lo": {
         "t": "But what is the Central Limit Theorem?",
         "d": 1875
@@ -14135,10 +14139,6 @@
       "2M0yhiUmHpo": {
         "t": "Simple Tool to Boost Heart Rate Variability (HRV) | Dr. Andrew Huberman",
         "d": 525
-      },
-      "2nuzf0FxO94": {
-        "t": "My Anti-Aging Skincare Routine",
-        "d": 618
       },
       "2plLbsiUfa8": {
         "t": "Law Of Attraction - Is 90% Correct (IT'S COMMON SENSE!!!)",
@@ -14851,6 +14851,10 @@
       "kzpPrwFm5-c": {
         "t": "Tools for Avoiding Heart Attack & Heart Disease | Dr. Peter Attia & Dr. Andrew Huberman",
         "d": 451
+      },
+      "kzV0k8Eb5ys": {
+        "t": "Morning Routines So BAD They're Good… (ft. Ashton Hall)",
+        "d": 960
       },
       "L-cv7UH3gLE": {
         "t": "How Fasting Impacts Your Ability to Focus | Dr. Andrew Huberman",
@@ -15870,10 +15874,6 @@
         "t": "The Psychology of Conformity",
         "d": 656
       },
-      "as0kJATV8WI": {
-        "t": "do you ever close instagram and then immediately open it?",
-        "d": 161
-      },
       "Au0z3EtUiBg": {
         "t": "You Think You Are Smart? There Are 9 Types of Intelligence!",
         "d": 297
@@ -16033,10 +16033,6 @@
       "DJiGuFCzaFo": {
         "t": "How to Be Correct About Everything All the Time",
         "d": 991
-      },
-      "DKl-K1qRGDc": {
-        "t": "Why Every Action Movie Looks the Same Now",
-        "d": 1436
       },
       "dLRLYPiaAoA": {
         "t": "27",
@@ -16293,6 +16289,10 @@
       "HZRDUZuIKg4": {
         "t": "The Most Powerful Way to Think | First Principles",
         "d": 498
+      },
+      "I1Aik57eFRc": {
+        "t": "What Dostoevsky Teaches Us About Suffering",
+        "d": 481
       },
       "i2wLyhgeYsw": {
         "t": "Buddhism is Kinda Out There, Man",
@@ -16753,6 +16753,10 @@
       "P6wH7bXG09k": {
         "t": "These Simple Words Can Change How You Think About The Past - Nietzsche",
         "d": 626
+      },
+      "p80oozcEOvM": {
+        "t": "The Netflixification of Cinema",
+        "d": 2247
       },
       "p9IOqd1LpkA": {
         "t": "The Memory Palace : Can You Do It?",
@@ -17840,10 +17844,6 @@
         "t": "Biggest Breakthroughs in Physics: 2023",
         "d": 801
       },
-      "5CsD8I396wo": {
-        "t": "I Hacked Into My Own Car",
-        "d": 1229
-      },
       "5eW6Eagr9XA": {
         "t": "The Expert Myth",
         "d": 1079
@@ -17875,10 +17875,6 @@
       "5YBwDNfOaxU": {
         "t": "Graphite and Its Awesome Properties",
         "d": 298
-      },
-      "5zI9sG3pjVU": {
-        "t": "Turbulent Flow is MORE Awesome Than Laminar Flow",
-        "d": 1112
       },
       "6-fbpMwK-eA": {
         "t": "What are neutron stars?  (Astronomy)",
@@ -18404,10 +18400,6 @@
         "t": "Why do women have periods?",
         "d": 286
       },
-      "CJhSSPO8Ulk": {
-        "t": "The Scientific Problem of Consciousness",
-        "d": 339
-      },
       "CkbClyVxRIU": {
         "t": "What is a Quadrilateral? – Geometric Shapes – Geometry",
         "d": 130
@@ -18783,6 +18775,10 @@
       "f9zyenX2PWk": {
         "t": "How these impossibly thin cuts are made",
         "d": 577
+      },
+      "FaxbxdI64UM": {
+        "t": "We Can See Forces Now",
+        "d": 865
       },
       "FbPZgOwnH4U": {
         "t": "Movie Night With a Physicist",
@@ -19447,6 +19443,10 @@
       "KSzuiqVjJg4": {
         "t": "7 HOLES in the Space Station - Smarter Every Day 135",
         "d": 491
+      },
+      "kt3783nSJWs": {
+        "t": "Evidence Earth's Core Is Leaking",
+        "d": 154
       },
       "kTXTPe3wahc": {
         "t": "Why Parallel Universes Are Probably Real",
@@ -21044,6 +21044,10 @@
         "t": "How Rainbows Form",
         "d": 234
       },
+      "XKSjCOKDtpk": {
+        "t": "Do we know how magnets work yet?",
+        "d": 2153
+      },
       "xKxrkht7CpY": {
         "t": "How do solar panels work? - Richard Komp",
         "d": 299
@@ -22429,6 +22433,10 @@
       "cVsQLlk-T0s": {
         "t": "More Cowbell - SNL",
         "d": 343
+      },
+      "D1G7MMopa0Y": {
+        "t": "Senate Hearing Cold Open - SNL",
+        "d": 455
       },
       "D3L7AjNfTKM": {
         "t": "ICE Meeting Cold Open - SNL",
@@ -25030,10 +25038,6 @@
         "t": "The Ingraham Angle Coronavirus Cold Open - SNL",
         "d": 561
       },
-      "xGX6SyfFHwA": {
-        "t": "Cut for Time: Jason - SNL",
-        "d": 236
-      },
       "xI_lxFv203I": {
         "t": "VP Fly Debate Cold Open - SNL",
         "d": 741
@@ -25347,10 +25351,6 @@
       "_CPxe8yql0Q": {
         "t": "Voyager's 15 Billion Mile Software Update",
         "d": 500
-      },
-      "_fLOgS7F5Bo": {
-        "t": "FINALLY: evidence for Hawking's AREA THEOREM of black holes",
-        "d": 957
       },
       "_P1xKh_kZFU": {
         "t": "The Andromeda-Milky Way Collision",
@@ -27152,6 +27152,10 @@
         "t": "Quantum Gravity and the Hardest Problem in Physics | Space Time",
         "d": 1000
       },
+      "YNQ-n5Q-rFQ": {
+        "t": "If the Universe is spinning, does it spin around a centre? #shorts #astronomy #physics",
+        "d": 123
+      },
       "yPhhVqjpnKE": {
         "t": "What's NASA Trying to Find at the Bottom of the Ocean?",
         "d": 922
@@ -27294,6 +27298,10 @@
         "t": "Red Lobster - The Fantastic Story",
         "d": 739
       },
+      "-nALpjW4QyE": {
+        "t": "The Root Beer Wars",
+        "d": 681
+      },
       "-R89vCHuoo4": {
         "t": "The Painful Death of BlackBerry",
         "d": 716
@@ -27433,10 +27441,6 @@
       "3Fx5Q8xGU8k": {
         "t": "Competition is for Losers with Peter Thiel (How to Start a Startup 2014: 5)",
         "d": 3028
-      },
-      "3jN77Aw7Utk": {
-        "t": "Context Engineering for Engineers",
-        "d": 677
       },
       "3knQNeVziKs": {
         "t": "Asking First Class Passengers How They Got Rich",
@@ -28041,6 +28045,10 @@
       "f4_14pZlJBs": {
         "t": "Before the Startup with Paul Graham (How to Start a Startup 2014: Lecture 3)",
         "d": 2901
+      },
+      "fB0H_HId6aM": {
+        "t": "3 tips for finding a job on YC's Work at a Startup",
+        "d": 86
       },
       "FbDkTKfPC5U": {
         "t": "How To Start A $1,000,000 Business With 0 Employees",
@@ -28726,10 +28734,6 @@
         "t": "The Decline of Quiznos...What Happened?",
         "d": 684
       },
-      "p5AQMAxslHg": {
-        "t": "The North Face - The Rise and Fall...And Rise Again",
-        "d": 679
-      },
       "p5jz07nU0k4": {
         "t": "Startup Financial Modeling 101: Tutorial and Template",
         "d": 671
@@ -28821,6 +28825,10 @@
       "qkvcfgFI2_Y": {
         "t": "Champion - The Rise and Fall...And Rise Again",
         "d": 693
+      },
+      "qO0iLEaBtHU": {
+        "t": "Michael Caine's Life Philosophy Changed Mine",
+        "d": 106
       },
       "qpGD31shbJQ": {
         "t": "Honestly #5 - @BBKiVines  (Part I)",
@@ -29297,10 +29305,6 @@
       "WONwUP_gyFo": {
         "t": "Google's $585 MILLION mistake",
         "d": 855
-      },
-      "WpXndHBtvCQ": {
-        "t": "How I actually make money (author, investor, founder)",
-        "d": 1724
       },
       "wv779vmyPVY": {
         "t": "How to Master AI Powered Creativity in Just 13 Minutes | Jeremy Utley",
@@ -29920,6 +29924,10 @@
         "t": "The clues to a great story | Andrew Stanton | TED",
         "d": 1157
       },
+      "L8HdlknRkA4": {
+        "t": "The “Godfather of AI” on the Risks That Worry Him Most | Geoffrey Hinton | TED",
+        "d": 1555
+      },
       "LjAsM1vAhW0": {
         "t": "Peter van Uhm: Why I chose a gun",
         "d": 1031
@@ -30099,10 +30107,6 @@
       "rSQNi5sAwuc": {
         "t": "How to control someone else's arm with your brain | Greg Gage",
         "d": 353
-      },
-      "RvzgUtjCxRw": {
-        "t": "How I Set Myself Free | Keke Palmer | TED",
-        "d": 777
       },
       "sa0RUmGTCYY": {
         "t": "The secret to desire in a long-term relationship | Esther Perel | TED",
@@ -30410,6 +30414,10 @@
         "t": "Algicosathlon Day 12",
         "d": 375
       },
+      "_uakNjlJ718": {
+        "t": "Did AI just crack the 49 year old math that secures the internet?",
+        "d": 317
+      },
       "_xfZIr5sDLw": {
         "t": "I built an Apple Vision Pro app... visionOS tutorial",
         "d": 559
@@ -30526,6 +30534,10 @@
         "t": "They Let the Intern Code...",
         "d": 769
       },
+      "-YNk9_e4pg4": {
+        "t": "The RAM Crisis Keeps Getting Worse",
+        "d": 1265
+      },
       "0-Py5VzB54s": {
         "t": "Rebuilding IBM's Most Obnoxious PC - PS/2 Model 70 Type 1",
         "d": 1855
@@ -30597,10 +30609,6 @@
       "1-hk3JaGlSU": {
         "t": "NeetCode's Hot Take Is SO Good",
         "d": 2148
-      },
-      "14B85quRQhw": {
-        "t": "Why Everyone Loves Zustand",
-        "d": 1767
       },
       "16gB2BDXwTo": {
         "t": "What exactly is the goop inside a lava lamp?",
@@ -30733,6 +30741,10 @@
       "2aw3MF8pY3w": {
         "t": "As a Microsoft Engineer, This Is the AI Agent Story That Scared Me",
         "d": 1124
+      },
+      "2cVnzx6ztJo": {
+        "t": "Google Fixed Your Antigravity Sub (Kinda)",
+        "d": 1160
       },
       "2Eibt5_0EVo": {
         "t": "Samsung Galaxy Note 4 Review!",
@@ -30898,10 +30910,6 @@
         "t": "What Happens If You Don't Shut Down Your Computer Properly?",
         "d": 349
       },
-      "3wz7YF2as-c": {
-        "t": "This VS Code theme is threatening people?",
-        "d": 866
-      },
       "42iQKuQodW4": {
         "t": "Linux Directories Explained in 100 Seconds",
         "d": 173
@@ -31021,10 +31029,6 @@
       "5DP0az1q_8M": {
         "t": "we're so back",
         "d": 649
-      },
-      "5DpspOXs1rM": {
-        "t": "The Rise and Fall of Yahoo!",
-        "d": 626
       },
       "5exFKr-JJtg": {
         "t": "How VGA Works",
@@ -31185,10 +31189,6 @@
       "6S5KRJv-7RU": {
         "t": "you can learn assembly in 10 minutes (try it RIGHT NOW)",
         "d": 588
-      },
-      "6SbyHukbBZc": {
-        "t": "Why Are Smartphones Getting So Expensive?",
-        "d": 580
       },
       "6tQJ5f4RAw4": {
         "t": "Algicosathlon Day 1",
@@ -31482,10 +31482,6 @@
         "t": "EVERY Image Effect in Unity Explained - Post Processing v2 Tutorial",
         "d": 805
       },
-      "9Wg6tiaar9M": {
-        "t": "the mongo db situation is crazy",
-        "d": 582
-      },
       "9ZEu_I-ido4": {
         "t": "How to make a Video Game in Unity - PROGRAMMING (E02)",
         "d": 611
@@ -31750,10 +31746,6 @@
         "t": "Samsung Galaxy S3 - How to perform a factory data reset : all 3 methods",
         "d": 237
       },
-      "BdPkVl4Y8TQ": {
-        "t": "The New React Native Architecture",
-        "d": 1559
-      },
       "beuoNuK2tbk": {
         "t": "How to make a Tower Defense Game (E01) - Unity Tutorial",
         "d": 837
@@ -31889,10 +31881,6 @@
       "c2J91UG6Fn8": {
         "t": "Old car headlights were all the same — which was a fairly bright idea",
         "d": 1521
-      },
-      "c5OPn_dyNcc": {
-        "t": "This might change how we build UI forever",
-        "d": 913
       },
       "c5Xy7NM0oWY": {
         "t": "ASUS Zenfone 2 Laser Review!",
@@ -32169,6 +32157,10 @@
       "djsyVgTGaRk": {
         "t": "Origins of the 3.5in Floppy Disk",
         "d": 1048
+      },
+      "DkNUoPbqdQ4": {
+        "t": "Your prompts should feel delusional",
+        "d": 1419
       },
       "Dkx5ydvtpCA": {
         "t": "10 Rendering Patterns for Web Apps",
@@ -32594,6 +32586,10 @@
         "t": "Did OpenAI actually build AGI? GPT-6 Astra first look",
         "d": 447
       },
+      "flV3-o_aCkA": {
+        "t": "This Happened While We Were Distracted By AI News..",
+        "d": 891
+      },
       "FlWII9xFabo": {
         "t": "It’s not just you",
         "d": 1120
@@ -32609,6 +32605,10 @@
       "fP5URbP30j0": {
         "t": "\"AI Can’t Replace Juniors\" - AWS CEO",
         "d": 563
+      },
+      "fpjDwg-1ATA": {
+        "t": "I think I'm addicted to Neon",
+        "d": 811
       },
       "FQPlEnKav48": {
         "t": "I built 10 web apps... with 10 different languages",
@@ -32769,10 +32769,6 @@
       "gh2RXE9BIN8": {
         "t": "everything is open source if you can reverse engineer (try it RIGHT NOW!)",
         "d": 836
-      },
-      "gh6aFBnwQj4": {
-        "t": "Anthropic just burned so much trust...",
-        "d": 1465
       },
       "GiYO1TObNz8": {
         "t": "The LED Traffic Light and the Danger of \"But Sometimes!\"",
@@ -32961,6 +32957,10 @@
       "HnMuNCl7tZ8": {
         "t": "The clever feature that makes cheap heaters safe — and why they're actually dangerous",
         "d": 1736
+      },
+      "HogW-SBsYE4": {
+        "t": "Volkswagen is in Serious Crisis",
+        "d": 1387
       },
       "HOSdPhAKupw": {
         "t": "Prime Reacts: The Flaws of Inheritance",
@@ -33262,6 +33262,10 @@
         "t": "Your dishwasher is better than you think (tips, tricks, and how they work)",
         "d": 1667
       },
+      "jI25v3pp5aY": {
+        "t": "So about Antigravity...",
+        "d": 994
+      },
       "JIbIYCM48to": {
         "t": "Top 50+ AWS Services Explained in 10 Minutes",
         "d": 705
@@ -33394,10 +33398,6 @@
         "t": "History of GPUs As Fast As Possible",
         "d": 497
       },
-      "jZT8APrzvc4": {
-        "t": "rust runs on EVERYTHING (no operating system, just Rust)",
-        "d": 1089
-      },
       "K_q-xnYRugQ": {
         "t": "Perhaps the weakest link in the US electrical system",
         "d": 1547
@@ -33509,10 +33509,6 @@
       "KSs5UR4jC1Q": {
         "t": "The Beauty Of Doom 3 Source Code",
         "d": 2492
-      },
-      "KSV-7ywHxeU": {
-        "t": "FABLE IS BACK! (And Sonnet 5 is here too)",
-        "d": 1718
       },
       "Kte-t1pQQ3I": {
         "t": "Getting A Tech Job In 2023",
@@ -33762,6 +33758,10 @@
         "t": "How to Choose a Headphone Amp and DAC",
         "d": 404
       },
+      "Me_NU5PI8Vk": {
+        "t": "The biggest launch in gaming history has one major flaw...",
+        "d": 368
+      },
       "meatOKCg0b0": {
         "t": "The BEST Backend Language for You | Prime Reacts",
         "d": 1977
@@ -33793,10 +33793,6 @@
       "Ml_2LdLKcF8": {
         "t": "ASUS ZenWatch 3 Review",
         "d": 416
-      },
-      "mmjUlFIaNLE": {
-        "t": "Firefox is hard to love",
-        "d": 1366
       },
       "mmuAmXRk9lA": {
         "t": "Why Can't You Install Windows on an Xbox?",
@@ -34598,6 +34594,10 @@
         "t": "WeWork - The $47 Billion Disaster",
         "d": 1198
       },
+      "qiE3QlP8YDc": {
+        "t": "Skylight Calendar? I Built My Own (and It's Better)",
+        "d": 1261
+      },
       "QISeei0R-KQ": {
         "t": "How to use NFC on Android",
         "d": 615
@@ -34618,10 +34618,6 @@
         "t": "OpenAI just dropped their Cursor killer",
         "d": 1370
       },
-      "QKgTZWbwD1U": {
-        "t": "Godot in 100 Seconds",
-        "d": 160
-      },
       "QN39W020LqU": {
         "t": "[Unity] Procedural Planets (E01 the sphere)",
         "d": 1002
@@ -34633,10 +34629,6 @@
       "qo_fUjb02ns": {
         "t": "Industrial-scale Web Scraping with AI & Proxy Networks",
         "d": 377
-      },
-      "qOrlYzqXPa8": {
-        "t": "50 macOS Tips and Tricks Using Terminal (the last one is CRAZY!)",
-        "d": 671
       },
       "qpXxcvS-g3g": {
         "t": "How to use GitHub with Unity",
@@ -34978,6 +34970,10 @@
         "t": "I can't believe nobody's done this before...",
         "d": 1135
       },
+      "sFuzabpwL7o": {
+        "t": "the nginx situation is crazy",
+        "d": 904
+      },
       "ShcR4Zfc6Dw": {
         "t": "Why so many distros? The Weird History of Linux",
         "d": 502
@@ -35017,10 +35013,6 @@
       "SmQ5K7UQPMM": {
         "t": "Clock logic - 8-bit computer clock - part 4",
         "d": 642
-      },
-      "SmyPTnlqhlk": {
-        "t": "10 weird algorithms every developer should know",
-        "d": 545
       },
       "SNdHuFxowwk": {
         "t": "Abit-BP6 ReCap - Dual Processor Motherboard Back to Life",
@@ -35242,6 +35234,10 @@
         "t": "coding in c until I go completely insane",
         "d": 74
       },
+      "TRp1TyHHvoI": {
+        "t": "Did AI Just Crack Encryption?",
+        "d": 930
+      },
       "tSC0u9T8ZL0": {
         "t": "LG G5 Camera Module Demonstration",
         "d": 377
@@ -35381,6 +35377,10 @@
       "UIQMq9MeBMY": {
         "t": "Best Portable Projectors of 2016!",
         "d": 421
+      },
+      "UJMrCTgJi0I": {
+        "t": "This Might Change Computers Forever",
+        "d": 1509
       },
       "UJqyxmhDWTM": {
         "t": "Why Piracy Will NEVER DIE",
@@ -36134,6 +36134,10 @@
         "t": "Algicosathlon Day 9",
         "d": 337
       },
+      "yvVo3eq0UKE": {
+        "t": "holy sh*t, they're back",
+        "d": 1376
+      },
       "YW-_GkUguMM": {
         "t": "D flip-flop",
         "d": 961
@@ -36181,6 +36185,10 @@
       "Z-jKsVbKFqM": {
         "t": "Reforming Capacitors - Everything you wanted to know",
         "d": 1148
+      },
+      "z2m8RI1upl4": {
+        "t": "GPT-6.2 Is Destroying Your Codebase",
+        "d": 643
       },
       "Z3mzOP_GyH8": {
         "t": "0x0020 - Era Linux on The 98 Machine with Druaga1",
@@ -36245,10 +36253,6 @@
       "zf_ooHoBuP0": {
         "t": "I'm Gonna Try Zed Now (RIP VSCode)",
         "d": 817
-      },
-      "zFELcHTki9U": {
-        "t": "the TRUTH about this NEW Language (BETTER Than Rust and C++?)",
-        "d": 456
       },
       "ZfG8BSTX0Lw": {
         "t": "8 Design Patterns | Prime Reacts",
