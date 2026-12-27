@@ -1,6 +1,8 @@
 declare global {
   interface Window {
     appHealth?: {
+      isIgnored?: () => boolean;
+      trackOnNextBatch?: (name: string) => boolean;
       track?: (name: string) => void;
       flush?: () => Promise<void>;
     };
