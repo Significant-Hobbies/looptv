@@ -343,7 +343,17 @@ test('counts a video only after its matching player confirms playback', async ({
       __outcomes: string[];
     };
     fixture.__outcomes = [];
-    window.appHealth = { track: (name) => fixture.__outcomes.push(name) };
+    window.appHealth = {
+      isIgnored: () => false,
+      trackOnNextBatch: (name) => {
+        fixture.__outcomes.push(name);
+        return true;
+      },
+      track: () => fixture.__outcomes.push('unexpected immediate event'),
+      flush: async () => {
+        fixture.__outcomes.push('unexpected flush');
+      },
+    };
     fixture.__emitPlayerState(2);
     fixture.__emitPlayerState(1);
   });

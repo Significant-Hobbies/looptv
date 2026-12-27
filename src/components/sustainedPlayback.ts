@@ -2,6 +2,23 @@
 let reported = false;
 const windowMs = 30_000;
 
+function allowed() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    return (
+      window === window.top &&
+      navigator.doNotTrack !== '1' &&
+      !(navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl &&
+      window.appHealth?.isIgnored?.() === false &&
+      typeof window.appHealth.trackOnNextBatch === 'function' &&
+      !params.getAll('fleet_qa').includes('1') &&
+      !params.getAll('fleet_internal').includes('1')
+    );
+  } catch {
+    return false;
+  }
+}
+
 interface Media {
   getCurrentTime(): number;
   getPlayerState(): number;
@@ -33,7 +50,7 @@ export function sustainedPlayback() {
   }
 
   function start(player: Media, selection: string) {
-    if (reported || cleanup) return;
+    if (reported || cleanup || !allowed()) return;
 
     let timer: ReturnType<typeof setTimeout> | undefined;
     function observe() {
@@ -50,7 +67,8 @@ export function sustainedPlayback() {
         if (reported || to === null || to - from < 7) return;
         reported = true;
         try {
-          window.appHealth?.track?.('looptv.playback.sustained_30s');
+          // Older SDKs lack the no-extra-request contract. Never fall back to track().
+          if (allowed()) window.appHealth?.trackOnNextBatch?.('looptv.playback.sustained_30s');
         } catch {
           // Optional measurement must not disturb the player.
         }

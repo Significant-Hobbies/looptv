@@ -3,11 +3,19 @@ import { afterEach, expect, it, vi } from 'vitest';
 async function setup() {
   vi.resetModules();
   vi.useFakeTimers();
-  const track = vi.fn();
+  const track = vi.fn().mockReturnValue(true);
+  const immediate = vi.fn();
+  const isIgnored = vi.fn(() => false);
   const flush = vi.fn();
   const doc = Object.assign(new EventTarget(), { visibilityState: 'visible' });
   vi.stubGlobal('document', doc);
-  vi.stubGlobal('window', { YT: { PlayerState: { PLAYING: 1 } }, appHealth: { track, flush } });
+  vi.stubGlobal('navigator', { doNotTrack: '0' });
+  vi.stubGlobal('window', {
+    location: { search: '' },
+    YT: { PlayerState: { PLAYING: 1 } },
+    appHealth: { trackOnNextBatch: track, track: immediate, flush, isIgnored },
+  });
+  Object.assign(window, { top: window });
   const state = { time: 0, id: 'fixture', status: 1 };
   const player = {
     getCurrentTime: () => state.time,
@@ -17,7 +25,18 @@ async function setup() {
   const { sustainedPlayback } = await import('../sustainedPlayback');
   const measurement = sustainedPlayback();
   const play = () => measurement.start(player, 'fixture');
-  return { state, player, doc, track, flush, play, stop: measurement.stop, sustainedPlayback };
+  return {
+    immediate,
+    isIgnored,
+    state,
+    player,
+    doc,
+    track,
+    flush,
+    play,
+    stop: measurement.stop,
+    sustainedPlayback,
+  };
 }
 
 afterEach(() => {
@@ -26,7 +45,7 @@ afterEach(() => {
 });
 
 it('queues one fixed outcome per document without a forced request or recurring timer', async () => {
-  const { play, player, state, track, flush, sustainedPlayback } = await setup();
+  const { play, player, state, track, immediate, flush, sustainedPlayback } = await setup();
   play();
   vi.advanceTimersByTime(29_999);
   play();
@@ -37,6 +56,7 @@ it('queues one fixed outcome per document without a forced request or recurring 
   sustainedPlayback().start(player, 'fixture');
   vi.advanceTimersByTime(60_000);
   expect(track.mock.calls).toEqual([['looptv.playback.sustained_30s']]);
+  expect(immediate).not.toHaveBeenCalled();
   expect(flush).not.toHaveBeenCalled();
   expect(vi.getTimerCount()).toBe(0);
 });
@@ -84,5 +104,37 @@ it('does not throw or retry on tracker failure', async () => {
   vi.advanceTimersByTime(30_000);
   play();
   expect(track).toHaveBeenCalledOnce();
+  expect(vi.getTimerCount()).toBe(0);
+});
+
+it.each(['dnt', 'gpc', 'qa', 'internal', 'ignore', 'opt-out after playback', 'old SDK'])(
+  'skips the outcome for %s',
+  async (mode) => {
+    const { play, state, track, immediate, flush, isIgnored } = await setup();
+    if (mode === 'dnt') vi.stubGlobal('navigator', { doNotTrack: '1' });
+    if (mode === 'gpc') vi.stubGlobal('navigator', { globalPrivacyControl: true });
+    if (mode === 'ignore') isIgnored.mockReturnValue(true);
+    if (mode === 'old SDK') delete window.appHealth?.trackOnNextBatch;
+    window.location.search = `?fleet_${mode}=1`;
+    play();
+    state.time = 30;
+    if (mode === 'opt-out after playback') isIgnored.mockReturnValue(true);
+    vi.advanceTimersByTime(30_000);
+    expect(track).not.toHaveBeenCalled();
+    expect(immediate).not.toHaveBeenCalled();
+    expect(flush).not.toHaveBeenCalled();
+  }
+);
+
+it('drops a declined outcome without starting a batch or retrying', async () => {
+  const { play, state, track, immediate, flush } = await setup();
+  track.mockReturnValue(false);
+  play();
+  state.time = 30;
+  vi.advanceTimersByTime(30_000);
+  play();
+  expect(track).toHaveBeenCalledOnce();
+  expect(immediate).not.toHaveBeenCalled();
+  expect(flush).not.toHaveBeenCalled();
   expect(vi.getTimerCount()).toBe(0);
 });
