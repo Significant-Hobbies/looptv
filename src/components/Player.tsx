@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useCallback, useImperativeHandle, useState, forwardRef } from 'react';
+import { sustainedPlayback } from './sustainedPlayback';
 import { recordEmbedAttempt } from '@/lib/watched';
 
 declare global {
@@ -144,6 +145,7 @@ function createPlayerHandle(playerRef: React.RefObject<YT.Player | null>): Playe
 }
 
 interface PlayerRefs {
+  measurement: ReturnType<typeof sustainedPlayback>;
   containerRef: React.RefObject<HTMLDivElement | null>;
   playerRef: React.MutableRefObject<YT.Player | null>;
   currentVideoRef: React.MutableRefObject<string>;
@@ -180,6 +182,11 @@ function buildPlayerOptions(refs: PlayerRefs) {
         refs.onReadyRef.current();
       },
       onStateChange: (e: YT.OnStateChangeEvent) => {
+        if (e.target === refs.playerRef.current && e.data === window.YT.PlayerState.PLAYING) {
+          refs.measurement.start(e.target, refs.currentVideoRef.current);
+        } else {
+          refs.measurement.stop();
+        }
         switch (e.data) {
           case window.YT.PlayerState.ENDED:
             refs.onEndedRef.current();
@@ -197,6 +204,7 @@ function buildPlayerOptions(refs: PlayerRefs) {
         }
       },
       onError: (e: YT.OnErrorEvent) => {
+        refs.measurement.stop();
         if (
           (e.data === 101 || e.data === 150) &&
           !refs.embedTrackedRef.current &&
@@ -227,6 +235,7 @@ const Player = forwardRef<PlayerHandle, PlayerProps>(function Player(
   const onPlayRef = useRef(callbacks.onPlay);
   const onPauseRef = useRef(callbacks.onPause);
   const sourceRef = useRef(source);
+  const [measurement] = useState(sustainedPlayback);
   useEffect(() => {
     onEndedRef.current = callbacks.onEnded;
     onErrorRef.current = callbacks.onError;
@@ -241,6 +250,7 @@ const Player = forwardRef<PlayerHandle, PlayerProps>(function Player(
   const createPlayer = useCallback(() => {
     if (!containerRef.current || playerRef.current) return;
     const refs: PlayerRefs = {
+      measurement,
       containerRef,
       playerRef,
       currentVideoRef,
@@ -253,7 +263,7 @@ const Player = forwardRef<PlayerHandle, PlayerProps>(function Player(
       sourceRef,
     };
     playerRef.current = new window.YT.Player(containerRef.current, buildPlayerOptions(refs));
-  }, []);
+  }, [measurement]);
 
   useEffect(() => {
     onApiReady(createPlayer, () => setApiUnavailable(true));
@@ -262,18 +272,20 @@ const Player = forwardRef<PlayerHandle, PlayerProps>(function Player(
         clearTimeout(apiLoadTimeout);
         apiLoadTimeout = null;
       }
+      measurement.stop();
       playerRef.current?.destroy();
       playerRef.current = null;
     };
-  }, [createPlayer]);
+  }, [createPlayer, measurement]);
 
   useEffect(() => {
+    measurement.stop();
     currentVideoRef.current = videoId;
     embedTrackedRef.current = false;
     if (playerRef.current && typeof playerRef.current.loadVideoById === 'function') {
       playerRef.current.loadVideoById(videoId);
     }
-  }, [videoId]);
+  }, [videoId, measurement]);
 
   if (apiUnavailable) {
     return (

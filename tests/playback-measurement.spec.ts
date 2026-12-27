@@ -139,7 +139,7 @@ test('counts a video only after its matching player confirms playback', async ({
             this.getVolume = () => 100;
             this.setVolume = () => {};
             this.getDuration = () => 100;
-            this.getCurrentTime = () => 0;
+            this.getCurrentTime = () => window.__mediaTime || 0;
             this.getVideoData = () => ({ video_id: this.videoId });
             this.loadVideoById = (videoId) => {
               this.videoId = videoId;
@@ -230,6 +230,7 @@ test('counts a video only after its matching player confirms playback', async ({
     Object.defineProperty(navigator, 'webdriver', { configurable: true, get: () => false });
     Object.defineProperty(navigator, 'userAgentData', { configurable: true, get: () => undefined });
   });
+  await page.clock.install();
   await page.goto('/science/');
   try {
     await page.waitForFunction(
@@ -334,4 +335,33 @@ test('counts a video only after its matching player confirms playback', async ({
     .poll(() => playbackEvents.filter((event) => event === 'video_played').length)
     .toBe(2);
   expect(playbackEvents.filter((event) => event === 'activated')).toHaveLength(1);
+
+  // A pause or buffer resets the visible playback window, even if playback resumes.
+  await page.evaluate(() => {
+    const fixture = window as typeof window & {
+      __emitPlayerState: (state: number) => void;
+      __outcomes: string[];
+    };
+    fixture.__outcomes = [];
+    window.appHealth = { track: (name) => fixture.__outcomes.push(name) };
+    fixture.__emitPlayerState(2);
+    fixture.__emitPlayerState(1);
+  });
+  await page.clock.fastForward(20_000);
+  await page.evaluate(() => {
+    const fixture = window as typeof window & {
+      __emitPlayerState: (state: number) => void;
+      __mediaTime: number;
+    };
+    fixture.__mediaTime = 20;
+    fixture.__emitPlayerState(3);
+    fixture.__emitPlayerState(1);
+    fixture.__mediaTime = 50;
+  });
+  const outcomes = () =>
+    page.evaluate(() => (window as typeof window & { __outcomes: string[] }).__outcomes);
+  await page.clock.fastForward(20_000);
+  expect(await outcomes()).toEqual([]);
+  await page.clock.fastForward(11_000);
+  expect(await outcomes()).toEqual(['looptv.playback.sustained_30s']);
 });
